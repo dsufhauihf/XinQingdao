@@ -498,6 +498,7 @@ struct Index {
             }, (item: QuickAction) => item.key)
           }
           .columnsTemplate('1fr 1fr')
+          .rowsTemplate('1fr 1fr')
           .columnsGap(12)
           .rowsGap(12)
           .width('100%')
