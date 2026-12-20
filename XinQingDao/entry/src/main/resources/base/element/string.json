@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "心晴岛主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "心晴岛：情绪打卡、心情日记与情绪统计"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "心晴岛"
+    },
+    {
+      "name": "RelaxAbility_desc",
+      "value": "放松空间：白噪音、呼吸训练与心理知识"
+    },
+    {
+      "name": "RelaxAbility_label",
+      "value": "放松空间"
+    }
+  ]
+}

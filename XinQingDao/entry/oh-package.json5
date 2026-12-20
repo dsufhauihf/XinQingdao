@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "心晴岛主模块（包含 EntryAbility 与 RelaxAbility 两个 UIAbility）",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}

@@ -1,0 +1,25 @@
+# 构建产物
+**/build/
+**/.preview/
+**/.cxx/
+*.hap
+*.hsp
+
+# Hvigor / DevEco Studio
+.hvigor/
+**/.hvigor/
+.idea/
+**/.idea/
+local.properties
+oh_modules/
+**/oh_modules/
+node_modules/
+**/node_modules/
+oh-package-lock.json5
+
+# Python
+__pycache__/
+*.pyc
+
+# 课程要求文档（非项目源码，不随仓库上传）
+*.docx

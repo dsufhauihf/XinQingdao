@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/MoodCheckIn",
+    "pages/MoodHistory",
+    "pages/MoodDetail",
+    "pages/Settings",
+    "pages/RelaxIndex",
+    "pages/WhiteNoise",
+    "pages/Breathing",
+    "pages/ArticleWeb"
+  ]
+}
